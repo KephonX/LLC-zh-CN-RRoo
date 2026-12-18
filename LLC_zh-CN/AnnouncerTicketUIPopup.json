@@ -1,0 +1,16 @@
+{
+  "dataList": [
+    {
+      "id": "select_announcer_popup_title",
+      "content": "选择播报员"
+    },
+    {
+      "id": "select_announcer_popup_confirm_desc",
+      "content": "选择{0}播报员吗？"
+    },
+    {
+      "id": "select_announcer_popup_exchange_confirm_desc",
+      "content": "选择已有的播报员时，将改为获得{0}。"
+    }
+  ]
+}

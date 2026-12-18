@@ -1,0 +1,632 @@
+{
+  "dataList": [
+    {
+      "id": "project_gs_speech_lesson_start_1",
+      "content": "开始吧。"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_2",
+      "content": "还在等什么？我先走一步咯？"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_3",
+      "content": "……我准备好了。"
+    },
+    {
+      "id": "project_gs_speech_middle_test_start",
+      "content": "……是时候证明自己了。"
+    },
+    {
+      "id": "project_gs_speech_condition_highest",
+      "content": "我现在神清气爽……！感觉可以好好集中注意力了。"
+    },
+    {
+      "id": "project_gs_speech_condition_medium",
+      "content": "今天要上什么课？"
+    },
+    {
+      "id": "project_gs_speech_condition_low",
+      "content": "我有点累了……抓紧完事吧。"
+    },
+    {
+      "id": "project_gs_speech_condition_lowest",
+      "content": "……这课是非上不可吗？"
+    },
+    {
+      "id": "project_gs_speech_condition_forced_lowest",
+      "content": "……我现在没心情上课。"
+    },
+    {
+      "id": "project_gs_speech_chat_1",
+      "content": "小时候，我的老师中有位留着花白胡子的老人。有时候，如果我答对了所有问题，他就会给我一块桂皮糖吃，那时候我并不想吃，就把它藏到枕头下面。真的，那糖又容易化又不好吃。可最近……我偶尔会想起那种味道。"
+    },
+    {
+      "id": "project_gs_speech_chat_2",
+      "content": "真正的学校是怎样的呢？……啊，我不是在嫌弃现在的课程。"
+    },
+    {
+      "id": "project_gs_speech_chat_3",
+      "content": "课程全都结束之后，你们就要前往下一个目的地了吧？才……才不会舍不得你们呢！我只是想知道你们这群臭虫什么时候才会走，所以就问问而已！没别的意思！"
+    },
+    {
+      "id": "project_gs_speech_neglect",
+      "content": "……等会儿再说吧。我正在喝茶。"
+    },
+    {
+      "id": "project_gs_speech_continuous_click",
+      "content": "喂！别再烦我了！老师就应该为人师表才对吧？？"
+    },
+    {
+      "id": "project_gs_speech_stats_wisdom_800",
+      "content": "知者不惑。"
+    },
+    {
+      "id": "project_gs_speech_stats_courage_800",
+      "content": "勇者不惧‌。"
+    },
+    {
+      "id": "project_gs_speech_stats_benevolence_800",
+      "content": "仁者不忧‌。"
+    },
+    {
+      "id": "project_gs_speech_stats_all_800",
+      "content": "……大家都是不错的老师。"
+    },
+    {
+      "id": "project_gs_speech_stats_all_850",
+      "content": "我原本没抱什么期待，但多亏了你们，我确实学到了不少。……谢谢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_1",
+      "content": "我、我准备好了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_2",
+      "content": "等……等一下嘛！一起走吧！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_3",
+      "content": "呼。我会试试的……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_middle_test_start",
+      "content": "虽然不能一起去……但我会为你加油的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_highest",
+      "content": "我今天感觉轻松自在。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_medium",
+      "content": "今天要上什么课呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_low",
+      "content": "看样子我也有些累了……哈哈……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_lowest",
+      "content": "今天……还是休息一下吧，您觉得怎样……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_1",
+      "content": "偶尔能在走廊那儿看到卫先生和子贡小姐，但他们的表情……看上去不太像是活人。到底是发生了什么，才能让他们露出那种表情呢……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_2",
+      "content": "还在上学的时候，我从来没觉得学习有趣过……但这次总觉得还挺有趣的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_3",
+      "content": "说起来，课程顺序究竟是以什么标准决定的呢？……经理您知道吗？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_neglect",
+      "content": "……！我……我没犯困！我只是在……想一些事。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_continuous_click",
+      "content": "这……这是校园暴力……！唔……仔细一想，我算是在公司工作……所以这应该算是职场暴力……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_wisdom_800",
+      "content": "如果我清楚自己在做什么，应该就不会动摇了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_courage_800",
+      "content": "现在，即使感到害怕……我也能踏出一步了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_benevolence_800",
+      "content": "知识和仁德并不相同……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_800",
+      "content": "我好像……确实跟以前不一样了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_850",
+      "content": "能走到这一步……果然还是多亏了大家……非常感谢。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_success",
+      "content": "我不会再回避自己的内心了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_success",
+      "content": "对，有些话该说就得说。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_normal",
+      "content": "我以前也是那样……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_failure",
+      "content": "……我长这样吗？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_failure",
+      "content": "这……是谁……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_success",
+      "content": "这样竟然真的行得通？！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_success",
+      "content": "原来是这种机制啊。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_normal",
+      "content": "嗯，我好像懂了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_failure",
+      "content": "我得再看一遍。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_failure",
+      "content": "这是什么意思……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_success",
+      "content": "幻想曲！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_success",
+      "content": "哪有在这种时候结束的啊！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_normal",
+      "content": "原来是这么一回事啊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_failure",
+      "content": "嘛，毕竟也不是所有故事都那么有趣。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_failure",
+      "content": "又不是在搞什么童话戏剧。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_success",
+      "content": "嗯，真是场难忘的冒险。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_success",
+      "content": "……！成功了！判定通过了！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_normal",
+      "content": "咳……不错。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_failure",
+      "content": "搞什么鬼！这家伙为什么会出现在这里！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_failure",
+      "content": "还不如出去散步呢。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_success",
+      "content": "我现在可以理解了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_success",
+      "content": "我得慎重下达判断。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_normal",
+      "content": "他们当时该怎么做呢……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_failure",
+      "content": "什么？怎么能吃那种东西啊？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_failure",
+      "content": "……我才没哭。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_success",
+      "content": "这也太明显了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_success",
+      "content": "这还挺有难度。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_normal",
+      "content": "两种……不对，应该是混了三种？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_failure",
+      "content": "似懂非懂……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_failure",
+      "content": "这怎么可能猜得中啊……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_success",
+      "content": "……嗯。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_success",
+      "content": "……呼，我做到了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_normal",
+      "content": "总算是能忍住一小会儿了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_failure",
+      "content": "啊？真的吗？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_failure",
+      "content": "喂！！！你为什么要记着那种事啊！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_success",
+      "content": "呼呼。看到我刚才的表情了吗？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_success",
+      "content": "这样应该就差不多了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_normal",
+      "content": "至少我们套出了想要的情报。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_failure",
+      "content": "……有必要做到这种地步吗？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_failure",
+      "content": "……这太愚蠢了。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_success",
+      "content": "嗯，授课结束啦！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_success",
+      "content": "我以前也有这种时候呢。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_normal",
+      "content": "那种事，就由我这家主……不对，就让姐姐我来……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_failure",
+      "content": "你……难道不累吗……？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_failure",
+      "content": "只……只是一条蚯蚓而已！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_success",
+      "content": "那是……胡、胡了！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_success",
+      "content": "……好，躲开了！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_normal",
+      "content": "3巡之后再丢牌就可以……！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_failure",
+      "content": "呼呼……嗯？！这怎么就碰了？！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_failure",
+      "content": "被发现了啊……哎呦。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_success",
+      "content": "呵，来试一试吧？"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_success",
+      "content": "哈！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_normal",
+      "content": "不错。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_failure",
+      "content": "胳、胳膊好痛。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_failure",
+      "content": "诶？！对、对不起……！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_success",
+      "content": "……呼。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_success",
+      "content": "……无形。"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_normal",
+      "content": "我好像快搞懂了……"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_failure",
+      "content": "啊……咳咳！"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_failure",
+      "content": "有没有下酒菜啊~？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_success",
+      "content": "没错，我期盼的是……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_success",
+      "content": "我觉得……心里轻松多了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_normal",
+      "content": "有些……难为情呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_failure",
+      "content": "我还是难以面对它呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_failure",
+      "content": "我、我……我……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_success",
+      "content": "……啊！它动起来了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_success",
+      "content": "原来是这种原理啊。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_normal",
+      "content": "啊哈……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_failure",
+      "content": "果然还是……很难懂呢。哈哈……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_failure",
+      "content": "唔……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_success",
+      "content": "夏、夜~"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_success",
+      "content": "等……等下！结局呢？！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_normal",
+      "content": "还有那种缘由……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_failure",
+      "content": "有点无聊呢……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_failure",
+      "content": "呃……还有没有其他故事呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_success",
+      "content": "……好感人的结局。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_success",
+      "content": "啊！这里应该……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_normal",
+      "content": "还挺有趣的。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_failure",
+      "content": "唔……缺一颗骰子，掉哪去了呢？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_failure",
+      "content": "……我都没来得及做些什么呢。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_success",
+      "content": "您肯定很不容易吧……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_success",
+      "content": "啊！我好像明白了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_normal",
+      "content": "没想到还有这种理由……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_failure",
+      "content": "啊……原来您是从那时候开始抽烟的……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_failure",
+      "content": "那个……我想去一趟卫生间……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_success",
+      "content": "全都找出来了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_success",
+      "content": "咻……真是有惊无险。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_normal",
+      "content": "确实是有两个……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_failure",
+      "content": "这……这个？还是说……是这个……吗？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_failure",
+      "content": "唔……唔唔……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_success",
+      "content": "……嗯。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_success",
+      "content": "……噗哈，成功了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_normal",
+      "content": "我比上次忍得更久了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_failure",
+      "content": "那是真的吗？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_failure",
+      "content": "默……默尔索先生！那都是什么时候的事了！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_success",
+      "content": "我现在是不是还挺熟练的？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_success",
+      "content": "啊……！我、我来试试。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_normal",
+      "content": "没想到这还挺不容易的……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_failure",
+      "content": "我……我们能不能试着说服他们呢……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_failure",
+      "content": "……对不起。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_success",
+      "content": "完美的课程……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_success",
+      "content": "我想起小时候的事了。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_normal",
+      "content": "看见没？哥哥我啊……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_failure",
+      "content": "他、他又开始活蹦乱跳了……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_failure",
+      "content": "诶……啊啊……！别哭啊！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_success",
+      "content": "……胡了！四暗刻……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_success",
+      "content": "呼……我等的就是这个！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_normal",
+      "content": "我应该没被看穿吧……？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_failure",
+      "content": "呼……呃，那是？！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_failure",
+      "content": "我竟然……垫底了……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_success",
+      "content": "……放马过来！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_success",
+      "content": "哈！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_normal",
+      "content": "呼……结束了吗？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_failure",
+      "content": "呃……肌肉酸痛……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_failure",
+      "content": "对、对不起……！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_success",
+      "content": "……嗯！"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_success",
+      "content": "……无形。"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_normal",
+      "content": "啊……哈？"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_failure",
+      "content": "唔唔……"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_failure",
+      "content": "唔……我觉得醉呼呼的……"
+    }
+  ]
+}

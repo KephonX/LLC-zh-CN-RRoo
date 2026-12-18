@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": 9308,
+      "name": "龙纹游戏牌",
+      "desc": "若自身的速度值高于自身技能的主要目标，则速度值每相差1点，使该技能造成的伤害+10%(最多+30%)\n\n[属于H公司的人格专属]\n若属于H公司的人格数不低于5名，则在本场战斗中触发该效果(不包括待命人员)\n\n使3技能造成的伤害+(50/硬币数)%(包括强化技能)\n- 使傲慢技能造成的伤害额外+20%\n\n[属于黑兽的人格专属]\n使属于魁首的人格基础技能的硬币威力+1\n\n自身每带有1层[HeishouComboCount]，使自身基础技能的基础威力+1\n- 暴食技能与3技能改为每带有1层[HeishouComboCount]，使该技能的基础威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9308,
+          "simpleDesc": "根据速度值之差，相应使<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93081,
+          "simpleDesc": "3技能造成的伤害与<noparse>基础威力增加</noparse>"
+        },
+        {
+          "abilityID": 93082,
+          "simpleDesc": "根据[HeishouComboCount]层数，相应使<noparse>基础威力增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9309,
+      "name": "红扇",
+      "desc": "对带有的负面状态数不少于6种的敌方单位使用的技能造成的伤害+20%(若是集中遭遇战，则改为以部位判定)\n\n[家主候选人 以实玛利专属]\n对带有的负面状态数不少于6种的敌方单位使用的基础技能的最终威力+(8/硬币数)(最少+1，向下取整；若是集中遭遇战，则改为以部位判定)\n\n技能“赤春”攻击前，若主要目标的[Burst]强度不低于20级，则该技能的最后一枚硬币命中时，对主要目标造成该硬币最终伤害量100%的嫉妒伤害\n\n令自身通过[StartXichun]效果获得的[StartXichun]层数变为2倍\n\n其他友方人格的技能单方面攻击并命中敌方单位时，使自身获得1层[WaitingXichun](每个技能最多1次)\n\n战斗开始时，若自身的[WaitingXichun]层数为3层，则作为技能顺序中最优先的技能，随机对目标使用“赤击-始”(自身解除待命或重返战斗的回合不会触发)\n\n回合结束时，若自身陷入混乱，则解除自身的混乱，下回合开始时使全体友方单位获得1层[AttackUp](每场战斗最多1次，不包括强制混乱)",
+      "simpleDesc": [
+        {
+          "abilityID": 9309,
+          "simpleDesc": "对带有多种负面状态的敌方单位<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93091,
+          "simpleDesc": "基础技能的<noparse>最终威力增加</noparse>"
+        },
+        {
+          "abilityID": 93092,
+          "simpleDesc": "“赤春”命中时，造成嫉妒伤害"
+        },
+        {
+          "abilityID": 93093,
+          "simpleDesc": "获得的[StartXichun]层数变为2倍"
+        },
+        {
+          "abilityID": 93094,
+          "simpleDesc": "获得[WaitingXichun]"
+        },
+        {
+          "abilityID": 93095,
+          "simpleDesc": "解除混乱，使全体友方单位获得[AttackUp]"
+        }
+      ]
+    },
+    {
+      "id": 9310,
+      "name": "黑色面甲",
+      "desc": "罪人陷入混乱时，使其处于混乱状态时的物理抗性变为0.5(每场战斗最多1次，不包括强制混乱)\n- 若该人格属于H公司，则使其恢复体力上限50%的体力\n- 立即解除混乱时，不会扣除该效果的触发次数\n\n[黑兽 - 午 魁首 李箱专属]\n回合开始时，使自身获得3层[BreakthroughHorse]\n\n若自身的速度值高于自身技能指定的目标，则使“破阵先锋”与“黑风马蹄月斩”的硬币威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9310,
+          "simpleDesc": "处于混乱状态时，物理抗性变为0.5"
+        },
+        {
+          "abilityID": 93101,
+          "simpleDesc": "获得[BreakthroughHorse]，硬币<noparse>威力增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9311,
+      "name": "蛇鳞围巾",
+      "desc": "攻击后，若敌方单位带有咒杀，则触发以下效果(每回合最多2次)\n- 对目标施加3层[Burst]\n- 使自身增加5级[Breath]强度并使自身获得2层[Breath]\n\n[BurstPoison]触发敌方单位的[Burst]伤害时，额外造成相当于伤害量的嫉妒伤害\n\n[属于黑兽 - 巳的人格专属]\n回合开始时，自身每带有1层[SnakeStance]，使自身获得1层[CriticalDamageUp]\n\n黑兽 - 巳 罗佳使用“绝命巳乱”，黑兽 - 巳 格里高尔使用“绝巳臂刺”，黑兽 - 巳 魁首 默尔索使用“绝巳绞杀”或“伯巳绝命巳乱”时，对主要目标施加[BurstPoison]\n\n对带有[BurstPoison]的目标使用3技能时，使该技能的最终威力+(5/硬币数)(最少+1，向下取整，包括强化技能)",
+      "simpleDesc": [
+        {
+          "abilityID": 9311,
+          "simpleDesc": "对目标施加[Burst]层数，获得[Breath]"
+        },
+        {
+          "abilityID": 93111,
+          "simpleDesc": "造成相当于[BurstPoison]伤害量的嫉妒伤害"
+        },
+        {
+          "abilityID": 93112,
+          "simpleDesc": "获得[CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93113,
+          "simpleDesc": "施加[BurstPoison]"
+        },
+        {
+          "abilityID": 93114,
+          "simpleDesc": "3技能的最终<noparse>威力增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9312,
+      "name": "清酒酒壶",
+      "desc": "拥有使单位增加[Breath]强度或获得[Breath]层数的攻击技能的人格暴击命中时，下回合使其获得1层[CriticalDamageUp](每回合每名人格最多1次)\n- 若该技能为增加[Burst]强度或施加[Burst]层数的技能，则改为获得2层[CriticalDamageUp]\n\n[<noparse>醉手夜客</noparse> 辛克莱专属]\n在本场战斗中首次登场时，使自身获得1层[DrunkAwakeningAlly](每场战斗最多1次)\n\n若自身的[SipOfAlcoholAlly]层数不低于4层，则使自身受到的伤害-20%\n\n对带有的[Burst]强度不低于15级的敌方单位使用的基础攻击技能的最终威力+(8/硬币数)(最少+1，向下取整)",
+      "simpleDesc": [
+        {
+          "abilityID": 9312,
+          "simpleDesc": "下回合使自身获得[CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93121,
+          "simpleDesc": "获得[DrunkAwakeningAlly]"
+        },
+        {
+          "abilityID": 93122,
+          "simpleDesc": "受到的<noparse>伤害减少</noparse>"
+        },
+        {
+          "abilityID": 93123,
+          "simpleDesc": "基础技能的<noparse>最终威力增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9313,
+      "name": "Seven协会徽章",
+      "desc": "拼点开始时，若敌方单位的[Burst]强度不低于40/60/80级，则使其拼点威力-1/2/3(若是集中遭遇战，则改为以部位判定)\n\n[属于Seven协会的人格专属]\n以上效果改为触发以下效果\n- 拼点开始时，若敌方单位的[Burst]强度不低于20/30/40级，则使其拼点威力-3/4/5(若是集中遭遇战，则改为以部位判定)\n\n若编入的属于Seven协会的人格不低于2/3/4名，则在本场战斗中，使属于Seven协会的人格的基础攻击技能获得以下效果(不包括待命人员)\n- 不低于2名：对物理抗性或罪孽抗性为致命的敌方单位造成的伤害+70%\n- 不低于3名：攻击前，若主要目标的[Burst]强度不低于7级，则使该技能的最终威力+2\n- 不低于4名：攻击前，若主要目标的[Burst]层数不低于7层，则使该技能的硬币威力+2",
+      "simpleDesc": [
+        {
+          "abilityID": 9313,
+          "simpleDesc": "敌方单位的<noparse>拼点威力减少</noparse>"
+        },
+        {
+          "abilityID": 93131,
+          "simpleDesc": "对抗性为致命的敌方单位<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93132,
+          "simpleDesc": "最终威力与硬币<noparse>威力增加</noparse>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "dataList": [
+    {
+      "id": 9284,
+      "name": "过时的红派服饰",
+      "desc": "友方单位通过基础攻击技能的技能或硬币效果恢复体力时，使恢复的体力+50%(每回合最多3次，向下取整)\n\n[高级定制::红派精品店 以实玛利专属]\n若高级定制::红派 赤红之神 辛克莱与自身同时在场，则回合开始时使自身获得1层[RougeIshmaelCocoon]并进入[RougeIshmaelCocoon]状态(每场战斗最多1次)\n- 若被动“进入<noparse>更衣室</noparse>…”的“本场战斗中，自身受到使自身体力降至0点的伤害时，无视该伤害，并立即使自身获得2层[RougeIshmaelCocoon]并进入[RougeIshmaelCocoon]状态(每场战斗最多1次)”效果触发，则专属效果不会触发\n- 若专属效果触发，则被动的“进入<noparse>更衣室</noparse>…”的“本场战斗中，自身受到使自身体力降至0点的伤害时，无视该伤害，并立即使自身获得2层[RougeIshmaelCocoon]并进入[RougeIshmaelCocoon]状态(每场战斗最多1次)”效果不会触发",
+      "simpleDesc": [
+        {
+          "abilityID": 9284,
+          "simpleDesc": "立即进入[RougeIshmaelCocoon]状态"
+        },
+        {
+          "abilityID": 92841,
+          "simpleDesc": "额外恢复体力"
+        }
+      ]
+    },
+    {
+      "id": 9285,
+      "name": "碳酸饮料",
+      "desc": "本回合不低于1次试图通过自身的技能或硬币效果恢复体力的罪人在下回合使其技能造成的伤害+10%并获得(该回合试图恢复量/10)层[AttackUp](最多6层，向下取整)\n\n若场上有与自身属于同一阵营的人格，则使自身获得层数相当于除自身以外与自身属于同一阵营的人格通过以上效果获得的[AttackUp]层数一半的[AttackUp](最少1层，每回合最多3层，向下取整)",
+      "simpleDesc": [
+        {
+          "abilityID": 9285,
+          "simpleDesc": "造成的伤害增加[TabExplain]，获得[AttackUp]"
+        }
+      ]
+    },
+    {
+      "id": 9286,
+      "name": "黑派品牌世家休闲裤",
+      "desc": "[Charge]强度不低于2级的友方单位触发[VibrationExplosion]时，触发以下效果\n- 对目标造成(自身的[Charge]强度与层数之积)点嫉妒伤害(每个技能最多2次，每次最多100点)\n- 若通过以上效果造成了2次嫉妒伤害，则下回合对目标施加3层[Binding]\n\n友方单位通过技能触发[VibrationExplosion]时，下回合使其获得(其[Charge]强度/3)层[AttackUp](每回合最多5层，向下取整)",
+      "simpleDesc": [
+        {
+          "abilityID": 9286,
+          "simpleDesc": "造成嫉妒伤害并施加[Binding]"
+        },
+        {
+          "abilityID": 92861,
+          "simpleDesc": "获得[AttackUp]"
+        }
+      ]
+    },
+    {
+      "id": 9287,
+      "name": "黑派玛丽珍鞋",
+      "desc": "战斗开始时带有的护盾最高的人格攻击命中时，对目标造成相当于该人格现存护盾50%的怠惰伤害(每个技能最多2次，每次最多100点，向下取整)\n- 若带有的护盾相同的人格不低于2名，则按编队顺序适用\n\n若该人格为[PersonalityCharge]，则改为造成相当于其护盾100%的怠惰伤害(每个技能最多3次，每次最多100点，向下取整)",
+      "simpleDesc": [
+        {
+          "abilityID": 9287,
+          "simpleDesc": "根据护盾相应造成怠惰伤害"
+        }
+      ]
+    },
+    {
+      "id": 9288,
+      "name": "裁缝之王的珠针",
+      "desc": "回合开始时，若没有敌方单位带有[SewingKingMark]，则随机对1名敌方单位施加[SewingKingMark](若是集中遭遇战，则以部位判定)",
+      "simpleDesc": [
+        {
+          "abilityID": 9288,
+          "simpleDesc": "施加[SewingKingMark]，阵亡时造成固定伤害"
+        }
+      ]
+    },
+    {
+      "id": 9289,
+      "name": "软骨",
+      "desc": "消耗[Charge]层数或特殊[Charge]的技能造成的伤害+(自身的[Charge]强度×2)%(最多+10%)\n\n回合结束时，若本回合自身消耗了[Charge]层数或特殊[Charge]，则下回合使自身获得1层[Agility]\n\n若目标的速度值低于自身，则使自身的拼点威力+1\n- 若自身属于西西弗，则改为最终威力+1",
+      "simpleDesc": [
+        {
+          "abilityID": 9289,
+          "simpleDesc": "造成的伤害，拼点威力与最终威力增加[TabExplain]，获得[Agility]"
+        }
+      ]
+    },
+    {
+      "id": 9290,
+      "name": "毛毯",
+      "desc": "本回合装备了守备技能的人格受到来自敌方单位攻击的伤害-20%\n- 战斗结束时，若自身为[PersonalityCharge]，则下回合使自身获得2层[AttackUp]\n- 战斗结束时，若自身属于西西弗，则下回合使自身获得1层[ResultEnhancement]",
+      "simpleDesc": [
+        {
+          "abilityID": 9290,
+          "simpleDesc": "受到的伤害减少[TabExplain]，获得[AttackUp]或[ResultEnhancement]"
+        }
+      ]
+    },
+    {
+      "id": 9291,
+      "name": "饰花剪刀",
+      "desc": "[第1顺位友方单位专属]\n\n属于西西弗的人格或[PersonalityCharge]基础技能的最后一枚硬币命中时，对主要目标造成相当于该硬币最终伤害量5%的斩击伤害(每个技能最多1次)",
+      "simpleDesc": [
+        {
+          "abilityID": 9291,
+          "simpleDesc": "对主要目标造成斩击伤害[TabExplain]"
+        }
+      ]
+    },
+    {
+      "id": 19291,
+      "name": "饰花剪刀+",
+      "desc": "[第1顺位友方单位专属]\n\n属于西西弗的人格或[PersonalityCharge]基础技能的最后一枚硬币命中时，对主要目标造成相当于该硬币最终伤害量<style=\"upgradeHighlight\">10%</style>的斩击伤害(每个技能最多1次)",
+      "simpleDesc": [
+        {
+          "abilityID": 19291,
+          "simpleDesc": "对主要目标造成斩击伤害[TabExplain]"
+        }
+      ]
+    },
+    {
+      "id": 29291,
+      "name": "饰花剪刀++",
+      "desc": "[第1顺位友方单位专属]\n\n属于西西弗的人格或[PersonalityCharge]基础技能的最后一枚硬币命中时，对主要目标造成相当于该硬币最终伤害量<style=\"upgradeHighlight\">15%</style>的斩击伤害(每个技能最多1次)",
+      "simpleDesc": [
+        {
+          "abilityID": 29291,
+          "simpleDesc": "对主要目标造成斩击伤害[TabExplain]"
+        }
+      ]
+    },
+    {
+      "id": 9301,
+      "name": "狂风呼啸的山丘",
+      "desc": "回合结束时，若自身陷入混乱，则解除自身的混乱，下回合开始时使全体敌方单位增加4级[Sinking]强度并对其施加4层[Sinking](每场战斗最多1次；不包括强制混乱；若是集中遭遇战，则改为所有部位)\n- 每编入2名属于呼啸山庄或埃德加家族的人格，该效果每场战斗可额外触发1次(每场战斗最多触发4次，包括待命人员)\n\n击杀敌方单位时，对[Sinking]层数最低的1名敌方单位施加2层[Sinking](每回合最多3次；若是集中遭遇战，则改为1个部位)\n\n命中带有理智值的敌方单位时，若目标的理智值为-45点，则对其造成相当于其[Sinking]强度的忧郁伤害\n\n集中遭遇战中，命中[Sinking]强度与[Sinking]层数之和不低于10点的敌方单位时，对目标造成(其[Sinking]强度/2)点忧郁伤害(每个技能最多1次)\n\n若命中敌方单位的技能为施加[Sinking](包括施加[Sinking]层数与特殊[Sinking])的技能，则改为其造成(其[Sinking]强度)点忧郁伤害，而非([Sinking]强度/2)点\n(适用于每回合首个攻击命中的施加[Sinking]的技能)\n\n[<noparse>狂猎</noparse> 希斯克利夫专属]\n回合开始时，若自身未带有[NightPathfinding]，则使自身获得1层[NightPathfinding]\n- 若自身的[Coffin]层数为5/10层，则改为使自身获得2/3层[NightPathfinding]\n- 使属于呼啸山庄或埃德加家族的人格获得1层[SoundOfStorm](每名人格每场战斗最多3次)\n\n使自身获得的[Coffin]层数变为2倍\n- 属于呼啸山庄或埃德加家族的人格击杀敌方单位时，使自身获得2层[Coffin]\n\n“悲恸雷鸣”的使用时效果额外使自身失去15点理智值\n- 该技能或本饰品的效果不会使自身的理智值低于-40点\n\n“悲恸雷鸣”的最后一枚硬币命中时，若敌方单位的[Sinking]强度不低于20级，则对其造成本硬币最终伤害量100%的忧郁伤害",
+      "simpleDesc": [
+        {
+          "abilityID": 9432,
+          "simpleDesc": "下回合使全体敌方单位增加4级[Sinking]强度并施加4层[Sinking]"
+        },
+        {
+          "abilityID": 94321,
+          "simpleDesc": "对[Sinking]层数最低的1名敌方单位施加2层[Sinking]"
+        },
+        {
+          "abilityID": 9436,
+          "simpleDesc": "根据目标带有的[Sinking]强度造成忧郁伤害"
+        },
+        {
+          "abilityID": 94361,
+          "simpleDesc": "根据目标带有的[Sinking]强度造成忧郁伤害"
+        },
+        {
+          "abilityID": 93011,
+          "simpleDesc": "获得[NightPathfinding]，属于特定阵营的人格获得[SoundOfStorm]"
+        },
+        {
+          "abilityID": 93012,
+          "simpleDesc": "获得的[Coffin]层数变为2倍"
+        },
+        {
+          "abilityID": 93013,
+          "simpleDesc": "属于特定阵营的人格击杀敌方单位时，获得[Coffin]"
+        },
+        {
+          "abilityID": 93014,
+          "simpleDesc": "“悲恸雷鸣”使用时减少的理智值增加"
+        },
+        {
+          "abilityID": 93015,
+          "simpleDesc": "“悲恸雷鸣”的最后一枚硬币命中时，造成忧郁伤害"
+        }
+      ]
+    },
+    {
+      "id": 9302,
+      "name": "霜之温度",
+      "desc": "回合开始时，若自身的理智值不低于40点或不高于-40点，则使自身获得1层[GainSinStockAdder]\n\n[拥有不低于2个减算硬币技能的人格专属]\n回合开始时，使自身失去15点理智值(该效果不会使自身的理智值低于-40点)\n\n本场战斗中，受到使自身的理智值降至-45点的理智伤害时，该回合期间使自身的理智值维持为-44点(每场战斗最多1次)\n(※ 仅适用于理智伤害，不对改变理智值或使用E.G.O技能等消耗理智值的效果生效) \n\n3技能或E.G.O技能攻击前，消耗最多5个与该技能属性相同的E.G.O资源，使该技能造成的伤害+(消耗的E.G.O资源数×10)%",
+      "simpleDesc": [
+        {
+          "abilityID": 9302,
+          "simpleDesc": "满足理智值条件时获得[GainSinStockAdder]"
+        },
+        {
+          "abilityID": 93021,
+          "simpleDesc": "回合开始时理智值减少"
+        },
+        {
+          "abilityID": 93022,
+          "simpleDesc": "受到使自身理智值降至-45点的理智伤害时，维持为-44点1次"
+        },
+        {
+          "abilityID": 93023,
+          "simpleDesc": "消耗E.G.O资源并使3技能与E.G.O技能<noparse>造成的伤害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9303,
+      "name": "逆鳞：葬花楔",
+      "desc": "[第1顺位人格专属]\n关卡开始时，使自身获得1层[YesDragonGift]\n\n根据该人格已失去体力比例，相应使其<noparse>造成的伤害增加</noparse>\n(每失去1%的已失去体力，造成的伤害+1%)\n\n该人格受到使其体力降至0点的伤害时，该回合其体力不会低于1点，解除其因受到伤害而陷入的混乱，并使其获得其体力上限50%的护盾(每场战斗最多1次，不包括强制混乱)\n- 通过该效果获得的护盾不会在回合结束时解除\n- 该效果触发时，解除[YesDragonGift]\n\n若目标为鸿园的君主 鸿璐，则回合开始时使其获得1层[YesDragonHostility](每回合最多1层)\n\n带有[YesDragonHostility]的人格受到敌方单位攻击时，解除该人格的[YesDragonHostility]并在本回合内使全体友方单位技能的最终威力+2，造成的伤害+20%",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "获得[YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "根据已失去体力比例，相应使<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "体力不会低于1点，获得护盾"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "鸿园的君主 鸿璐获得[YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "全体友方单位技能的最终威力与<noparse>造成的伤害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "儿童用剪刀",
+      "desc": "回合开始时最先编入的友方单位进行拼点时每有1枚硬币被摧毁，使该技能的拼点威力+2(最多+10)\n\n回合开始时最先编入的友方单位的被摧毁的不可摧毁的硬币攻击开始时，使其最终威力+2，造成的伤害+50%",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "根据被摧毁的硬币数，相应使<noparse>拼点威力增加</noparse>"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "被摧毁的不可摧毁的硬币最终威力与<noparse>造成的伤害增加</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "空置的刀架",
+      "desc": "回合开始时，若属于蜘蛛巢的人格不低于5名，则触发该效果(以编队人员为基准)\n\n使友方单位造成的斩击伤害+20%\n\n若该友方单位属于蜘蛛巢，则使其\n- 1技能的拼点威力+1\n- 2技能的基础威力+1\n- 3技能的硬币威力+(3/硬币数)(最少+1，向下取整)\n\n[蜘蛛巢 子辈专属]\n编入与自身属于同一手指的父辈时，使自身3技能的最终威力+2，造成的伤害+20%(包括阵亡人格；不包括E.G.O技能)\n\n[蜘蛛巢 父辈专属]\n编入与自身属于同一手指的子辈时，使自身3技能造成的伤害+40%(包括阵亡人格；不包括E.G.O技能)\n\n[蜘蛛巢之刃 良秀专属]\n若没有友方单位存活，则使自身技能造成的伤害+40%\n空间斩-残的最后一枚硬币命中时，对目标造成该硬币最终伤害量40%的斩击伤害",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "友方单位<noparse>造成的斩击伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "1、2、3技能的<noparse>威力增加</noparse>"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "3技能的最终威力与<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "3技能<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "技能<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "根据最终伤害量相应造成斩击伤害"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "巡回式随机奖励装置",
+      "desc": "回合开始时，获得(当前回合数+当前阶层数)层[RailWayTwoGift]，[RailWayTwoGift]效果随机适用于以下1种效果(最多15次)\n- 造成的暴怒伤害+10%\n- 造成的色欲伤害+10%\n- 造成的怠惰伤害+10%\n- 造成的暴食伤害+10%\n- 造成的忧郁伤害+10%\n- 造成的傲慢伤害+10%\n- 造成的嫉妒伤害+10%",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "获得[RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "粉红花瓣纷飞的异想体卵",
+      "desc": "最先编入的友方单位攻击命中时，若没有目标带有[AlriuneGift]，则对该目标施加[AlriuneGift](每回合最多1次，若是集中遭遇战，则改为以部位判定)\n- 该友方单位对带有[AlriuneGift]的目标使用的基础攻击技能的最终威力+1，造成的伤害+10%\n- 带有[AlriuneGift]的目标阵亡时，解除其[AlriuneGift]并随机对1名敌方单位造成1~500点暴食伤害3次(每回合最多1次，若是集中遭遇战，则在部位被破坏或截除时触发)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "施加[AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "最终威力与<noparse>造成的伤害增加</noparse>"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "随机对敌方单位造成暴食伤害"
+        }
+      ]
+    }
+  ]
+}

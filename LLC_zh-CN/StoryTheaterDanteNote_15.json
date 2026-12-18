@@ -1,0 +1,20 @@
+{
+  "dataList": [
+    {
+      "id": "LeNoir",
+      "content": "黑派"
+    },
+    {
+      "id": "LeRouge",
+      "content": "红派"
+    },
+    {
+      "id": "LeKhaki",
+      "content": "褐派"
+    },
+    {
+      "id": "LeNeant",
+      "content": "虚无派"
+    }
+  ]
+}

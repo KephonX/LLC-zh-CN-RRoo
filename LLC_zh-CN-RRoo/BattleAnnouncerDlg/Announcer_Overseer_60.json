@@ -1,0 +1,132 @@
+{
+  "dataList": [
+    {
+      "id": "announcer_cheer_60_1",
+      "dlg": "想要做出优质的皮革，必须遵照程序、遵从管制进行工作。穿上那样的皮革制成的服装，说不定能跻身于上层的T台呢。顺眼的姿态。"
+    },
+    {
+      "id": "announcer_cheer_60_2",
+      "dlg": "客死留皮，人台死亦留皮。回收遗物。"
+    },
+    {
+      "id": "announcer_specialcheer_60_1",
+      "dlg": "皮革磨损得很严重啊。原料损伤。"
+    },
+    {
+      "id": "announcer_specialcheer_60_2",
+      "dlg": "这副模样和破布没什么差别了。之后说不定能做成件拼布作品。策划新作纸样。"
+    },
+    {
+      "id": "announcer_enemy_break_60_1",
+      "dlg": "呼呜呜……！！你看到了吗？即将落入我怀中的那张生皮！期待值上升。"
+    },
+    {
+      "id": "announcer_ally_break_60_1",
+      "dlg": "唔，脱离管制了啊。考虑再次收监。"
+    },
+    {
+      "id": "announcer_killenemy_60_1",
+      "dlg": "该收获了。不要遗落一张生皮或是一枚眼球，请统统收集起来吧。所有权转让。"
+    },
+    {
+      "id": "announcer_ally_dead_60_1",
+      "dlg": "下一位罪犯请就位~补充人员。"
+    },
+    {
+      "id": "announcer_enemy_adv_60_1",
+      "dlg": "虽然表面的损伤有些可惜，不过……没关系。我也很擅长制作绒面革的。切割表皮。"
+    },
+    {
+      "id": "announcer_ally_adv_60_1",
+      "dlg": "一切都在按部就班地进行呢。已确认程序有效性。"
+    },
+    {
+      "id": "announcer_ally_advex_60_1",
+      "dlg": "偶尔确实会有客人提出定制单。说想要镌刻了各种苦难与逆境的坚韧皮革制成的物品。唔……现在正是时候。理想的光泽。"
+    },
+    {
+      "id": "announcer_danger_60_1",
+      "dlg": "现在只剩下抛光了，要是在这种时候前功尽弃不就可惜了吗？刺激挑战欲。"
+    },
+    {
+      "id": "announcer_enemy_specialskill_60_1",
+      "dlg": "唔……能感受到……被夹在夹板上的皮革痛苦挣扎的声音……观测到破裂预兆。"
+    },
+    {
+      "id": "announcer_enemy_specialgimmick_60_1",
+      "dlg": "正在观察……嗯，这似乎是例外情况。请求例外处理。"
+    },
+    {
+      "id": "announcer_advatk_physical_60_1",
+      "dlg": "干净利落地进行了去肉啊。手法精湛。"
+    },
+    {
+      "id": "announcer_disadvatk_physical_60_1",
+      "dlg": "你看过裁剪规定了吗？个性懒惰。"
+    },
+    {
+      "id": "announcer_advatk_attr_60_1",
+      "dlg": "真是标准的铬鞣工艺。正适合染料着色。合理的工程。"
+    },
+    {
+      "id": "announcer_disadvatk_attr_60_1",
+      "dlg": "只是看着都让人觉得丢脸的判断啊。共情羞耻。"
+    },
+    {
+      "id": "announcer_enemy_specialbuff_60_1",
+      "dlg": "闻上去像是高级化学药品一样。到底用了什么？掌握竞品。"
+    },
+    {
+      "id": "announcer_enemy_specialdebuff_60_1",
+      "dlg": "请先切掉生蛆的部分。需要积极修剪。"
+    },
+    {
+      "id": "announcer_ally_specialbuff_60_1",
+      "dlg": "哦……请问这是得到了什么？各位罪犯散发着优雅的气息呢。欢迎服务。"
+    },
+    {
+      "id": "announcer_ally_specialdebuff_60_1",
+      "dlg": "哎呀！油鞣皮革怎么能干成这样。我说过要好好涂刷吧。怠慢工作。"
+    },
+    {
+      "id": "announcer_enemy_destroy_60_1",
+      "dlg": "刚刚切下的那块轻薄的部分，正适合做成薄外套呢。展露欲望。"
+    },
+    {
+      "id": "announcer_enemy_destroy_60_2",
+      "dlg": "啊，掉落的肉片请送去预处理区。别忘记盖上我的标志。确保剩余库存。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_60_1",
+      "dlg": "不合常理的思维方式啊。怀疑目标的智力。"
+    },
+    {
+      "id": "announcer_round_takebigdmg_60_2",
+      "dlg": "那对眼部开孔是因为面皮不足才挖开的吗？产生疑问。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_60_1",
+      "dlg": "啊……感叹与称赞。"
+    },
+    {
+      "id": "announcer_round_givebigdmg_60_2",
+      "dlg": "很好。请保持这种节奏，再集中一些吧。沿脖子直线划开就可以无损地剥下生皮了。现场处理。"
+    },
+    {
+      "id": "announcer_multikillenemy_60_1",
+      "dlg": "竟然能将如此多的手脚完美地切下！无需吝啬称赞了。表扬功绩。"
+    },
+    {
+      "id": "announcer_battle_win_60_1",
+      "dlg": "工作失败……当然是不可能的。我的工程可是完美的。完美无缺。"
+    },
+    {
+      "id": "announcer_battle_defeat_60_1",
+      "dlg": "规定……未遵守。程序……未遵循。成果……连再生皮都不如……全体罪犯集合。预告额外鞣制。"
+    },
+    {
+      "id": "announcer_equip_60_1",
+      "dlg": "工作时间到了~部署罪犯。像往常一样，在我的管制下进行优雅的制革吧。开始工作。"
+    }
+  ]
+}

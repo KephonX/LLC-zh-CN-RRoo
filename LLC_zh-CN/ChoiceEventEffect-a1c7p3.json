@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "LoseRatioHpOnly",
+      "content": "{conditions}{targets}失去{amount}%的体力！"
+    },
+    {
+      "id": "Choice_901070401",
+      "content": "获得2个暴怒属性E.G.O资源\n获得2个傲慢属性E.G.O资源"
+    },
+    {
+      "id": "Choice_901070402",
+      "content": "获得2个色欲属性E.G.O资源\n获得2个暴食属性E.G.O资源"
+    },
+    {
+      "id": "Choice_901070403",
+      "content": "获得2个忧郁属性E.G.O资源\n获得2个嫉妒属性E.G.O资源"
+    },
+    {
+      "id": "Choice_901070404",
+      "content": "下回合战斗开始时，对所有罪人施加4层破裂 "
+    },
+    {
+      "id": "Choice_901070405",
+      "content": "下回合战斗开始时，对所有罪人施加4层破裂 并增加4级破裂 强度"
+    }
+  ]
+}

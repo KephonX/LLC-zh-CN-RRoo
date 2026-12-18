@@ -1,0 +1,694 @@
+{
+  "dataList": [
+    {
+      "id": 600201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "行云",
+          "desc": "[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[AttackDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度(每个技能最多1次)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "阴云",
+          "desc": "[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Paralysis]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration](每个技能最多1次)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "拔刀姿态",
+          "desc": "[WhenUse] 使自身恢复5点理智值\n- 若现存体力不高于50%，则改为恢复10点",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[SlashTakeDamageUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[DefenseDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "云斩",
+          "desc": "优先指定[Laceration]强度最高的目标\n[WhenUse]\n- 自身每带有50层[SharpSensibility]，使本技能的攻击容量+1，硬币威力+1\n- 使本技能造成的伤害+(自身的[SharpSensibility]层数)%\n[WhenUse] 使本技能造成的伤害+(主要目标的[Laceration]强度)%(最多+50%)\n[DefeatDuel] 对自身施加3层[Paralysis]；使本技能造成的伤害-75%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkillAll] 消耗自身所有[SharpSensibility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的[Laceration]层数不低于5层，则触发其[Laceration]2次，并使其[Laceration]层数减少2层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "雨斩",
+          "desc": "[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[AttackDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的[Laceration]层数不低于10层，则触发其[Laceration]1次，并使其[Laceration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600206,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "黑云斩",
+          "desc": "[WhenUse] 若目标的[Laceration]强度不低于6级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加3级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[Paralysis]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的[Laceration]层数不低于10层，则触发其[Laceration]1次，并使其[Laceration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600207,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "空间斩[黑云]",
+          "desc": "优先指定[Laceration]强度最高的目标\n[WhenUse]\n- 自身每带有25层[SharpSensibility]，使本技能的攻击容量+1\n- 自身每带有50层[SharpSensibility]，使本技能的硬币威力+1\n- 使本技能造成的伤害+(自身的[SharpSensibility]层数)%\n[WhenUse] 使本技能造成的伤害+(主要目标的[Laceration]强度与层数之和)%(最多+100%)\n[DefeatDuel] 对自身施加4层[Paralysis]；使本技能造成的伤害-75%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkillAll] 消耗自身所有[SharpSensibility]",
+          "flavor": "由黑云会第二组组长始创的剑术。虽然是尚不完美的斩击，却也能将空间斩开一瞬。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度并对其施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的[Laceration]层数不低于5层，则触发其[Laceration]2次，并使其[Laceration]层数减少2层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "恒压追击",
+          "desc": "[WhenUse] 自身每带有1层[DogThunder]，使本技能的硬币威力+1(最多+3)\n[WhenUse] 目标的[Laceration]强度与[Burst]强度之和每有5级，使本技能造成的伤害+15%(最多+60%)\n[WhenUse] 若目标的[ElectricShock]层数不低于3层，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 使本技能造成的伤害-50%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目标增加5级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加4层[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "避雷",
+          "desc": "[WhenUse] 自身每带有1层[DogThunder]，使本技能的硬币威力+1(最多+3)\n[WhenUse] 目标的[Laceration]强度与[Burst]强度之和每有5级，使本技能造成的伤害+20%(最多+80%)\n[WhenUse] 若目标的[ElectricShock]层数不低于3层，则使本技能的所有硬币转化为[SuperCoin]\n[DefeatDuel] 使本技能造成的伤害-50%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目标增加5级[Burst]强度并对其施加2层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "赤色闪电",
+          "desc": "[WhenUse] 自身每带有2层[ElectricPolePower]，使本技能的攻击容量+1(最多+5)\n[WhenUse] 自身每带有1层[ElectricPolePower]，使本技能的最终威力+1，造成的伤害+10%(分别最多+10，+100%)\n[WhenUse] 主要目标的[Laceration]强度与[Burst]强度之和每有5级，使本技能造成的伤害+15%(最多+60%)\n[DefeatDuel] 使本技能造成的伤害-50%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 解除自身的[ElectricPolePower]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合使目标增加10级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "垃圾处理",
+          "desc": "若目标的[Laceration]强度不低于4级，则使本技能的硬币威力+1\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[Laceration]"
+                },
+                {
+                  "desc": "本硬币命中时，使自身恢复本硬币造成伤害量30%的体力"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] 重复使用本硬币(每个技能最多3次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "333..1973",
+          "desc": "[StartBattle] 使自身获得4层[Persistent]\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身的混乱阈值后移5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层流血 "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "后巷深宵",
+          "desc": "若目标的[Laceration]强度不低于2级，则使本技能的硬币威力+1\n[DefeatDuel] 使本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身恢复8点体力"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身恢复8点体力"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身的混乱阈值后移8"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次(使其[Laceration]层数减少1层)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "触摸",
+          "desc": "[WhenUse] 使自身获得5层[ChargeRouge]\n[WhenUse] 若目标的[Laceration]强度不低于5级，则使本技能的基础威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得5层[ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不是这样的",
+          "desc": "[WhenUse] 使自身获得3层[ChargeRouge]\n[WhenUse] 若目标的[Laceration]强度不低于5级，则使本技能的硬币威力+1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "反馈",
+          "desc": "[WhenUse] 目标每带有3层[Laceration]，使本技能的硬币威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]，使本技能的硬币威力+1并使本技能的所有硬币转化为[SuperCoin]\n[WhenUse] 使自身获得5层[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[AttackDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "监制",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>每有1个未被破坏的红派签名款袖摆部位</u></b></mark></color>，使本技能的最终威力+2(最多+10)，造成的伤害+10%(最多+50%)\n[WinDuel] 消耗自身所有[ChargeRouge]层数，每消耗1层[ChargeRouge]，使本技能造成的伤害+5%(最多+100%)\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 触发目标的[Laceration]1次，并使其[Laceration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "有力反馈",
+          "desc": "[WhenUse] 目标每带有3层[Laceration]，使本技能的硬币威力+1(最多+2)\n[WhenUse] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]，使本技能的硬币威力+1并使本技能的所有硬币转化为[SuperCoin]\n[WhenUse] 使自身获得5层[ChargeRouge]\n[WinDuel] 使自身获得5层[ChargeRouge]",
+          "flavor": "谁把工作搞成这样？",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Binding]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身的[ChargeRouge]层数不低于10层，则消耗10层[ChargeRouge]并重复使用本硬币(每个技能最多1次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "啊，红派的诸位！我将宣布品牌的方向性。",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 使除自身以外的全体友方单位获得10层[ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "品牌再造",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 本回合结束时，击杀全体红派 高级工作人员，每击杀1名工作人员，使自身获得1层[RougeManagerInterior]\n- 该工作人员每剩余25%的体力，使自身额外获得1层[RougeManagerInterior]\n[EndBattle] 下回合召唤3名红派 高级工作人员",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "全员集合",
+          "desc": "[StartBattle] 下回合召唤2名友方单位(每回合最多1次)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

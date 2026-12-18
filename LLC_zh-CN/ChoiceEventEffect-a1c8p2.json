@@ -1,0 +1,28 @@
+{
+  "dataList": [
+    {
+      "id": "GetConfirmedObject",
+      "content": "获得器物{reward}！"
+    },
+    {
+      "id": "GetConfirmedCoin",
+      "content": "获得{stack}枚{reward}！"
+    },
+    {
+      "id": "LoseConfirmedCoin",
+      "content": "失去{stack}枚{reward}！"
+    },
+    {
+      "id": "DestroyObject",
+      "content": "失去器物{reward}！"
+    },
+    {
+      "id": "GetConfirmedObjectOnWinBattle",
+      "content": "下场战斗胜利后，将获得器物 {reward}！"
+    },
+    {
+      "id": "HiddenGiftUnlockHiddenRoute",
+      "content": "地图中追加了新的道路！"
+    }
+  ]
+}

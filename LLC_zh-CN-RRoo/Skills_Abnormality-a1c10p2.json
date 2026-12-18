@@ -1,0 +1,1910 @@
+{
+  "dataList": [
+    {
+      "id": 150301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "还给我…",
+          "desc": "若目标装备了守备技能，则使本技能造成的伤害-90%\n自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力+1\n[WhenUse] 目标每带有5层[TangleBlackYarn]，使本技能的基础威力+1(最多+2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "给我…",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力+1\n[WhenUse] 主要目标每带有3层[TangleBlackYarn]，使本技能的拼点威力+1(最多+8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的<mark=#ff000040><b><u>[TangleBlackYarn]层数不低于15层，则使其陷入混乱</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "不要夺走它…",
+          "desc": "自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力+1\n[WhenUse] 主要目标每带有5层[TangleBlackYarn]，使本技能的基础威力+1(最多+2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "纠缠与缠结",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力+1\n[WhenUse] 目标每带有3层[TangleBlackYarn]，使本技能的拼点威力+1(最多+8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加4层[Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的<mark=#ff000040><b><u>[TangleBlackYarn]层数不低于15层，则使其陷入混乱</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "古老之物的挣扎",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力-1\n[WhenUse] 主要目标每带有3层[TangleBlackYarn]，使本技能的基础威力+1(最多+3)\n[WhenUse] 若主要目标的[TangleBlackYarn]层数不低于15层，则使本技能的基础威力+3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标的<mark=#ff000040><b><u>[TangleBlackYarn]层数不低于15层，则使其陷入混乱</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "缠结",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n自身每带有1层[HeavyBlackYarn]，使本技能的拼点威力-1\n[WhenUse] 主要目标每带有3层[TangleBlackYarn]，使本技能的基础威力+1(最多+3)\n[WhenUse] 若主要目标的[TangleBlackYarn]层数不低于15层，则使本技能的基础威力+3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加5层[TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加5层[TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "深渊巨口",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n[StartBattle] 目标每带有2层[TangleBlackYarn]，使本技能的基础威力+1，造成的伤害+10%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加5层[TangleBlackYarn]"
+                },
+                {
+                  "desc": "[DefeatDuelAttack] <mark=#ff000040><b><u>解除目标10层[TangleBlackYarn]</u></b></mark>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目标<mark=#ff000040><b><u>陷入混乱</u></b></mark>或其<mark=#ff000040><b><u>[TangleBlackYarn]层数不低于20层</u></b></mark>，则重复使用本硬币(每个技能最多1次)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] <mark=#ff000040><b><u>对目标造成其体力上限150%的固定伤害</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "濯洗",
+          "desc": "[DuelCounter]\n[WhenUse] 目标每带有2层[TangleBlackYarn]，使本技能的基础威力+1\n[WinDuel] <mark=#ff000040><b><u>解除目标所有[TangleBlackYarn]</u></b></mark>并解除使用本技能的部位所有[SickBlackYarn]\n[DefeatDuel] <mark=#ff000040><b><u>解除目标所有[TangleBlackYarn]</u></b></mark>并使使用本技能的部位的[SickBlackYarn]层数减半(向上取整)",
+          "flavor": "但是在百货店时代，古老时代的残滓是无法洗净的。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加3层[Binding]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "春之诞",
+          "desc": "[EndSkill] <mark color=#ff000040><b><u>使目标失去5点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "秋之暮",
+          "desc": "[EndSkill] <mark color=#ff000040><b><u>使目标失去5点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Sinking]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "想成为人类的人偶",
+          "desc": "[WhenUse] 目标的[Vibration]强度与[Sinking]强度之和每有3级，使本技能的最终威力+1(最多+2)\n[EndSkill] <mark color=#ff000040><b><u>使目标失去10点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成相当于其[Sinking]强度的理智伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "想成为人偶的人类",
+          "desc": "[WideAreaRampage]\n[WhenUse] 主要目标的[Vibration]强度与[Sinking]强度之和每有3级，使本技能的最终威力+1(最多+2)\n[EndSkill] <mark color=#ff000040><b><u>使全体目标失去10点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加5层[AlriuneSillage]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加5层[AlriuneSillage]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "本硬币会命中全体攻击目标"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "芳香的月桂冠",
+          "desc": "<mark color=#ff000040><b><u>可无视速度值与本技能拼点</mark></b></u>\n本技能不会对目标造成伤害且不会触发目标的[Sinking]\n[EndSkill] <mark color=#ff000040><b><u>使目标获得[FlowerLaurelWreath](每回合最多1次)</mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标恢复20点理智值"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "心怀归于泥土的愿望",
+          "desc": "[WhenUse] 主要目标的[Vibration]强度与[Sinking]强度之和每有3级，使本技能的最终威力+1(最多+8)\n[WhenUse] <mark color=#ff000040><b><u>若主要目标未带有[FlowerLaurelWreath]，则使本技能的最终威力+5</mark></b></u>\n[DefeatDuel]\n- 使本技能造成的伤害-80%\n- 使本技能造成的伤害不会使目标陷入混乱\n- 使本技能不会触发目标的[Sinking]\n\n[EndSkill] <mark color=#ff000040><b><u>使全体目标失去10点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标\n[EndSkillAll] 使自身的[AlriunePetal]层数变为0层",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加相当于其[AlriuneSillage]层数的[Vibration]强度(每名目标分别判定)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加相当于其[AlriuneSillage]层数的[Sinking]强度(每名目标分别判定)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "与所有渴望生的事物一同归于坟墓",
+          "desc": "[CantDuel] [CantChangeTarget]\n本技能不会触发目标的守备技能\n若目标未陷入恐慌或侵蚀，则取消本次攻击",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标造成其体力上限120%的固定伤害 "
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150108,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "若所有人心中的欲望都被花朵代替…",
+          "desc": "可无视速度值与本技能拼点\n本技能不会对目标造成伤害\n[EndSkill] <mark color=#ff000040><b><u>使目标失去25点理智值</mark></b></u>\n- 不包括带有[FlowerLaurelWreath]的目标",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加10级[Sinking]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "花堆",
+          "desc": "使本技能造成的伤害固定为0点",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[AlriuneSillage]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[AlriuneSillage]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "心之裂隙",
+          "desc": "使本技能造成的伤害固定为0点\n[WhenUse] 目标的负面状态强度之和每有3级，使本技能的最终威力+1(最多+2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Sinking]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加1层[Vulnerable]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "缠绕的绝望",
+          "desc": "使本技能造成的伤害固定为0点\n[WhenUse] 目标每带有3种负面状态，使本技能的最终威力+1(最多+3)\n[DefeatDuel]\n- 使本技能不会触发目标的[Sinking]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <mark color=#ff000040><b><u>对目标造成相当于其[Sinking]强度的理智伤害</mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151901,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "启动",
+          "desc": "[StartBattle]\n<mark color=#ff000040><b><u>- 使自身获得自身体力上限30%的护盾</mark></b></u>\n- 使自身的[ChargeKhaki]层数恢复至最大值\n- 下回合使自身获得1层[SpreadingDye]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151902,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "引线",
+          "desc": "自身每带有2级[ChargeKhaki]强度，使本技能的拼点威力+1(最多+3)\n[WhenUse] 下回合使自身获得1层[Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <mark color=#ff000040><b><u>下回合对目标施加1层[Binding]</mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "环缝",
+          "desc": "若自身的速度值高于目标，则使本技能造成的伤害+20%\n自身每带有2级[ChargeKhaki]强度，使本技能的硬币威力+1(最多+2)\n[WhenUse] 消耗4层[ChargeKhaki]并使本技能的硬币威力+2\n[WhenUse] <mark color=#ff000040><b><u>若自身的速度值高于目标或现存体力低于50%，则</mark></b></u>\n- 使本技能的所有硬币转化为[SuperCoin]\n- 使本技能造成的伤害+(速度值之差×15)%[TabExplain](最多+40%)\n<mark color=#ff000040><b><u>[DefeatDuel] 下回合对自身施加1层[Binding]</mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加4级[Laceration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[ThreadDye]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[ThreadDye]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若本硬币为[SuperCoin]，则<mark color=#ff000040><b><u>使自身获得4层[ChargeKhaki]</mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151904,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "平缝",
+          "desc": "若自身的速度值高于目标，则使本技能造成的伤害+20%\n自身每带有2级[ChargeKhaki]强度，使本技能的硬币威力+1(最多+2)\n[WhenUse] 消耗4层[ChargeKhaki]并使本技能的硬币威力+2\n[WhenUse] <mark color=#ff000040><b><u>若自身的速度值高于目标或现存体力低于50%，则</mark></b></u>\n- 使本技能的所有硬币转化为[SuperCoin]\n- 使本技能造成的伤害+(速度值之差×15)%[TabExplain](最多+40%)\n[WinDuel] 下回合使自身获得1层[Agility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[ThreadDye]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加1层[ThreadDye]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若本硬币为[SuperCoin]，则<mark color=#ff000040><b><u>使自身获得4层[ChargeKhaki]</mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "三针底面绷缝彩虹色锁边",
+          "desc": "[WideAreaRampage]\n可无视速度值与本技能拼点\n自身每带有2级[ChargeKhaki]强度，使本技能的最终威力+1(最多+3)\n[WhenUse] 消耗自身所有[ChargeKhaki]层数，每消耗1层[ChargeKhaki]，使本技能造成的伤害+5%\n[WhenUse] 目标的[Laceration]强度与[Laceration]层数之和每有3点，使本技能的硬币威力+1(最多+3)\n[DefeatDuel]\n- 对自身施加10层[AttackDmgDown]与4层[Paralysis]\n- 使本技能造成的伤害不会使目标陷入混乱\n[EndSkillAll] <mark color=#ff000040><b><u>结束本回合</mark></b></u>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "本硬币会命中全体目标"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 触发目标的[Laceration]1次，并使其[Laceration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 下回合对目标施加3层[ThreadDye]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对带有[Inactible]的目标触发以下效果"
+                },
+                {
+                  "desc": "- 下回合使目标陷入混乱"
+                },
+                {
+                  "desc": "- 对目标造成本硬币最终伤害量20%的色欲伤害"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "镶边",
+          "desc": "[WhenUse]\n- 若自身的[ChargeKhaki]层数不低于10层，则使本技能的硬币威力+1\n- 若自身带有[LargeTailoringShears]，则使本技能造成的伤害+(自身的[LargeTailoringShears]层数×10)%(最多+30%)\n[WhenUse] 若自身的[ChargeKhaki]层数低于15层，则使自身获得2层[ChargeKhaki]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度并对其施加2层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeKhaki]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[ScissorsMark]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "裁剪",
+          "desc": "[WhenUse]\n- 若自身的[LargeTailoringShears]层数不低于2层，则使本技能的攻击容量+1\n- 若自身的[ChargeKhaki]层数不低于10层，则使本技能的硬币威力+1\n[WhenUse] 使自身获得4层[ChargeKhaki]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度并对其施加2层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeKhaki]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[ScissorsMark]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[ScissorsMark]"
+                },
+                {
+                  "desc": "<mark=#ff000040><b><u>[UnBrokenCoinOnSucceedAttack] 下回合使自身获得1层[FinishedFabric]</u></b></mark>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若自身的[ChargeKhaki]层数不低于12层，则消耗4层[ChargeKhaki]，使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "固定，并沿纸样裁切",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n[WhenUse]\n- 若自身的[ChargeKhaki]层数不低于10层，则消耗10层[ChargeKhaki]并使本技能的硬币威力+2\n· 消耗最多20层剩余的[ChargeKhaki]，每消耗1层[ChargeKhaki]，使本技能造成的伤害+1%(最多+20%)\n<mark=#ff000040><b><u>[DefeatDuel]\n- 使自身的[FinishedFabric]层数减少3层\n- 使本技能造成的伤害-75%\n- 对自身施加4层[Paralysis]</u></b></mark>\n- 使本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得3层[ChargeKhaki]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加4级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加3层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加5层[ScissorsMark]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "<mark=#ff000040><b><u>[UnBrokenCoinOnSucceedAttack] 下回合使自身获得3层[FinishedFabric]</u></b></mark>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "斜裁",
+          "desc": "<mark=#ff000040><b><u>可无视速度值与本技能拼点</u></b></mark>\n[WhenUse]\n- 使本技能的攻击容量+(自身的[LargeTailoringShears]层数)(最多+3)\n- 若自身的[ChargeKhaki]层数不低于10层，则消耗10层[ChargeKhaki]并使本技能的硬币威力+2\n- 消耗最多20层剩余的[ChargeKhaki]，每消耗1层[ChargeKhaki]，使本技能造成的伤害+1%(最多+20%)\n<mark=#ff000040><b><u>[DefeatDuel]\n- 使自身的[FinishedFabric]层数减少3层\n- 使本技能造成的伤害-90%\n- 对自身施加4层[Paralysis]</u></b></mark>\n- 使本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目标为主要目标，则其施加5层[ScissorsMark]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]1次，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "<mark=#ff000040><b><u>[UnBrokenCoinOnSucceedAttack] 下回合使自身获得1层[FinishedFabric]</u></b></mark>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 若目标为主要目标，则使其[VibrationExplosion]2次，并使其[Vibration]层数减少2层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149505,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "纸样制作",
+          "desc": "<mark=#ff000040><b><u>[CantChangeTarget]\n指定[TailoringTarget]</u></b></mark>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<mark=#ff000040><b><u>[OnSucceedAttack] 对目标施加9层[ScissorsMark]</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149506,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "链式锁边",
+          "desc": "<mark=#ff000040><b><u>[CantChangeTarget]\n指定[TailoringTarget]</u></b></mark>\n自身每带有1层[LargeTailoringShears]，\n使本技能的最终威力+1，造成的伤害+20%(分别最多+3，+60%)\n自身每带有1级[ChargeKhaki]强度\n使本技能造成的伤害+4%(最多+20%)\n<mark=#ff000040><b><u>[WhenUse] 若目标罪人\n- 装备了守备技能，则对自身施加4层[Paralysis]并使本技能造成的伤害不会使目标陷入混乱\n- 未装备守备技能，则下回合使自身获得10层[FinishedFabric]</u></b></mark>\n[EndSkill]\n- <mark=#ff000040><b><u>拼点结束后，</u></b></mark>对目标施加(目标技能的最终威力/2)层[DamagedFabric](最多20层)\n<mark=#ff000040><b><u>- 消耗目标所有[ScissorsMark]</u></b></mark>\n<mark=#ff000040><b><u>[EndBattle] 下回合使自身获得1层[LargeTailoringShears]</u></b></mark>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]1次，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]2次，并使其[Vibration]层数减少2层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "被钉刺穿吧",
+          "desc": "[WhenUse] 自身每带有3级[ChargeNoir]强度，使本技能的硬币威力+1(最多+3)",
+          "flavor": "钉子是为了被锤子钉入而存在。被锤子钉入的存在就是钉子。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得5层[ChargeNoir]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得5层[ChargeNoir]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "钉啊，生长吧",
+          "desc": "[WhenUse] 自身每带有3级[ChargeNoir]强度，使本技能的硬币威力+1(最多+3)\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "flavor": "只要有锤子挥舞的地方，就存在钉子。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150603,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "敲打",
+          "desc": "[WhenUse] 自身每带有3级[ChargeNoir]强度，使本技能的硬币威力+1(最多+3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "默视",
+          "desc": "[WinDuel] 对目标施加3层[Vibration]\n[WinDuel] 使目标[VibrationExplosion]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Vulnerable]"
+                },
+                {
+                  "desc": "<mark=#ff000040><b><u>[DefeatDuelAttack] 对目标施加1层[NoirShieldPiece]</u></b></mark>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150605,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "保存神域的宣告",
+          "desc": "可无视速度值与本技能拼点，直到使用本技能时，自身不会陷入混乱\n\n[StartBattle] 敌方单位每装备1个守备技能，使本技能的拼点威力-2(最多-10)\n\n[WhenUse] 若主要目标<mark=#ff000040><b><u>未带有[NoirShieldPiece]，则使本技能的最终威力+5</u></b></mark>\n[WhenUse] 消耗自身所有[ChargeNoir]层数\n- 每消耗3层[ChargeNoir]，使本技能的最终威力+1\n- 使本技能造成的伤害+(消耗的[ChargeNoir]层数×5)%\n<mark=#ff000040><b><u>- 使自身获得1层[NoirField]</u></b></mark>\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目标带有[NoirShieldPiece]，则"
+                },
+                {
+                  "desc": "- 使目标受到本硬币造成的最终伤害-95%"
+                },
+                {
+                  "desc": "- 使本硬币造成的伤害不会使目标陷入混乱"
+                },
+                {
+                  "desc": "- 解除目标的[NoirShieldPiece]，并使其获得2层[VibrationResonance]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加5级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]3次，并使其[Vibration]层数减少3层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标的混乱阈值前移(本硬币造成的最终伤害量)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150606,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "启示",
+          "desc": "直到使用本技能时，自身不会陷入混乱\n<mark=#ff000040><b><u>[StartBattle] 使自身增加999级[NoirShieldUp]强度</u></b></mark>",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "誓约",
+          "desc": "[SupportEnemy]\n\n[EndSkill] 若本技能的目标为友方单位，则使其获得6层[AttackUp]\n[EndSkill] 目标友方单位使用随机攻击技能\n\n[DefeatDuel] 对自身施加1层[Vulnerable]\n<mark=#ff000040><b><u>[DefeatDuel] 使自身的[NoirShieldUp]强度减少150级</u></b></mark>",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "吾将断绝汝之诞生。",
+          "desc": "可无视速度值与本技能拼点，直到使用本技能时，自身不会陷入混乱\n[WhenUse] 自身每带有100级[NoirShieldUp]强度，使本技能的最终威力+1\n[WhenUse] 若目标带有[NoirShieldPiece]，则使本技能的拼点威力-5\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 结束本回合",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加5级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[NoirNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加5级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 自身每带有200级[NoirShieldUp]强度，使目标额外[VibrationExplosion]1次(最多4次)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]3次"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "几度挥落，吾将断绝汝之诞生！",
+          "desc": "可无视速度值与本技能拼点，直到使用本技能时，自身不会陷入混乱\n\n[WhenUse] 消耗自身所有[ChargeNoir]层数\n- 每消耗3层[ChargeNoir]，使本技能的最终威力+1\n- 使本技能造成的伤害+(消耗的[ChargeNoir]层数×5)%\n\n[WhenUse] 若主要目标带有[NoirShieldPiece]，则使本技能的拼点威力-5\n[WhenUse] 若主要目标未带有[NoirShieldPiece]，则使本技能的最终威力+5\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱\n[EndSkill] 结束本回合",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加5级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加1层[NoirNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 对目标施加2层[NoirNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若目标带有[NoirShieldPiece]，则"
+                },
+                {
+                  "desc": "- 使目标受到本硬币造成的最终伤害-95%"
+                },
+                {
+                  "desc": "- 使本硬币造成的伤害不会使目标陷入混乱"
+                },
+                {
+                  "desc": "- 解除目标的[NoirShieldPiece]，并使其获得2层[VibrationResonance]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加5级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150610,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "信徒们，应答召唤",
+          "desc": "[StartBattle] 下回合召唤5名黑派友方单位(场上除自身以外的其他友方单位数不会超过5名)\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "你的购买记录呢？",
+          "desc": "使本技能造成的伤害+(自身的护盾数)%(最多+20%)\n[WhenUse] 使自身获得2层[ChargeNoir]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "你的购买资格呢？",
+          "desc": "[WhenUse] 自身的[ChargeNoir]层数与目标的[Vibration]强度之和每有6点，使本技能的硬币威力+1(最多+2)\n[WhenUse] 使自身获得3层[ChargeNoir]\n[WinDuel] 使自身获得2层[ChargeNoir]\n[WhenUse] 若自身的[ChargeNoir]强度不低于3级，则使本技能的最后一枚硬币转化为[SuperCoin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "印花[法兰绒]",
+          "desc": "使本技能造成的伤害+(自身的护盾点数)%(最多+50%)\n[WhenUse] 目标每带有6级[Vibration]强度，使本技能的最终威力+1(最多+2)\n[WhenUse] 消耗自身最多15层[ChargeNoir]，\n使自身获得体力上限(消耗的[ChargeNoir]层数×2)%的护盾，通过该效果获得的护盾持续至下回合\n[WhenUse] 若自身消耗的[ChargeNoir]层数不低于10，则使本技能的硬币威力+2并使本技能的所有硬币转化为[SuperCoin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使自身获得3层[ChargeNoir]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标[Switch_Vibration]为[VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层\n- 自身每带有2级[ChargeNoir]强度，使该效果额外触发1次(最多2次)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "面料强化",
+          "desc": "本技能对友方单位使用，且对友方单位造成的伤害固定为0点\n[WhenUse] 目标每带有4级[Vibration]强度，使本技能的最终威力+2(最多+6)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 本回合与下回合使自身获得3层[DefenseUp]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标获得(自身的[ChargeNoir]层数)层[Charge]\n- 若目标的[Charge]层数为最大值，则下回合使其获得3层[DefenseUp]与5层[NoirBindArmor]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150405,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "为了保存",
+          "desc": "本技能对友方单位使用，且对友方单位造成的伤害固定为0点\n[WhenUse] 目标每带有4级[Vibration]强度，使本技能的最终威力+2(最多+6)\n[WhenUse] 若自身的[ChargeNoir]强度不低于3级，则使本技能的所有硬币转化为[SuperCoin]\n[WhenUse] 若自身的[ChargeNoir]层数低于10层，则使自身获得至10层[ChargeNoir]，每获得2层[ChargeNoir]，对自身施加1层[Vulnerable]\n[DefeatDuel] 消耗自身一半[ChargeNoir]层数\n[EndSkill] 消耗自身所有[ChargeNoir]层数",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 本回合与下回合使自身获得2层[DefenseUp]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标获得(自身的[ChargeNoir]层数)层[Charge]\n- 若目标的[ChargeNoir]层数为最大值，则下回合使其获得3层[DefenseUp]与5层[NoirBindArmor]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "你的价格是？",
+          "desc": "[WhenUse] 使自身获得2层[ChargeNoir]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Vibration]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150502,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "遍布瑕疵",
+          "desc": "[WhenUse] 自身的[ChargeNoir]层数与目标的[Vibration]强度之和每有6点，使本技能的硬币威力+1(最多+2)\n[WhenUse] 使自身获得3层[ChargeNoir]\n[WinDuel] 使自身获得2层[ChargeNoir]\n[WhenUse] 若自身的[ChargeNoir]强度不低于3级，则使本技能的最后一枚硬币转化为[SuperCoin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使自身获得2层[ChargeNoir]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150503,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "印花[毛毡]",
+          "desc": "使本技能造成的伤害+(自身的护盾点数)%(最多+50%)\n[WhenUse] 目标每带有6级[Vibration]强度，使本技能的最终威力+1(最多+2)\n[WhenUse] 消耗自身最多15层[ChargeNoir]，\n使自身获得体力上限(消耗的[ChargeNoir]层数×2)%的护盾，通过该效果获得的护盾持续至下回合\n[WhenUse] 若自身消耗的[ChargeNoir]层数不低于10，则使本技能的硬币威力+2并使本技能的所有硬币转化为[SuperCoin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加1级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加1级[Vibration]强度"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标增加1级[Vibration]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标[Switch_Vibration]为[VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 若自身消耗的[ChargeNoir]层数不低于10层，则使目标[VibrationExplosion]，并使目标的[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 150504,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "印花[回响]",
+          "desc": "若自身带有护盾时受到敌方单位攻击，则对该敌方单位造成(自身的[ChargeNoir]强度×[NoirBindArmor]层数)点伤害\n[WhenUse] 使自身获得3层[ChargeNoir]",
+          "coinlist": []
+        }
+      ]
+    },
+    {
+      "id": 148801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "剥皮",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Laceration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "去肉",
+          "desc": "场上<mark=#ff000040><b><u>每有1名鞣制罪犯存活，使本技能造成的伤害+10%</u></b></mark>\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Laceration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Vulnerable]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "大脑鞣制",
+          "desc": "无法改变目标\n本技能优先指定现存体力比例最低的友方单位\n\n若自身未能攻击指定的目标，则取消本技能",
+          "flavor": "用宰杀后的生皮的脑部脂肪进行鞣制处理。B3F的秘传酱汁。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 若目标为友方单位，则触发以下效果\n- 将目标放回背后\n- 使自身恢复体力上限1%的体力\n- 使自身恢复20点理智值\n- 本回合与下回合使自身获得2层[AttackDmgUp]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "片皮",
+          "desc": "[EndBattle] 下回合召唤最多2名鞣制罪犯并使其获得[B3FreshMob]\n\n- 召唤时场上存活的鞣制罪犯不会超过6名\n- 每召唤1名鞣制罪犯，消耗自身体力上限0.5%的体力\n- <mark=#ff000040><b><u>满足以下条件之一时，禁用此效果</u></b></mark>\n· 以本技能对应行动槽为主要目标的攻击技能不低于2个\n· 场上存活的鞣制罪犯不低于6名",
+          "flavor": "将原罪与生皮分割开的处理",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "大规模片皮",
+          "desc": "[EndBattle] 下回合召唤最多4名鞣制罪犯并使其获得[B3FreshMob]\n- 召唤时场上存活的鞣制罪犯不会超过6名\n- 每召唤1名鞣制罪犯，消耗自身体力上限0.5%的体力\n\n[StartBattle] 下回合使全体友方单位获得1层[AttackDmgUp]",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "原罪的脑部脂肪摔纹",
+          "desc": "场上<mark=#ff000040><b><u>每有1名鞣制罪犯存活，使本技能造成的伤害+10%</u></b></mark>\n[StartBattle] 使除自身以外的全体友方单位获得2层[Enhancement]\n[WhenUse] 若现存体力低于体力上限的50%，则场上每有1名鞣制罪犯存活，使本技能的最终威力+1\n[DefeatDuel] 使本技能造成的伤害-80%，且本技能造成的伤害不会使目标陷入混乱",
+          "flavor": "在它的大脑中，罪犯们的大脑不断被摇晃着混杂在一起，以脑部脂肪鞣制过的皮革散落得到处都是。",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加3级[Burst]强度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 148807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "惩罚 抛光 完成",
+          "desc": "[CantDuel]\n本技能不会触发目标的守备技能(包括可拼点守备技能)\n\n[EndSkill] 随机命令3名鞣制罪犯对目标使用随机技能(优先选择未陷入混乱的友方单位)",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "使本硬币造成的伤害+100%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加10级[Vibration]强度"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加3层[Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使目标[VibrationExplosion]，并使其[Vibration]层数减少1层"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "喷洒脑部脂肪",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使目标增加2级[Burst]强度"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Reduction]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "涂抹脑部脂肪",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 对目标施加2层[Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加5层[DefenseDown]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 下回合对目标施加2层[Paralysis]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 149103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "赎罪的压花",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 使管制员的部位与本体恢复管制员体力上限1%的体力"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 使管制员的部位与本体恢复管制员体力上限1%的体力"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

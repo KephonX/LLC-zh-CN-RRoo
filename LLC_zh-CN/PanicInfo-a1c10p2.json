@@ -1,0 +1,44 @@
+{
+  "dataList": [
+    {
+      "id": 1109,
+      "panicName": "无法忘记的痛苦",
+      "lowMoraleDescription": "使自身获得3层[Protection]",
+      "panicDescription": "使自身获得5层[Protection]",
+      "flavor": "……好疼。他们撕裂了我。现在却又保护着我。好奇怪。我喜欢现在这样。可是又害怕会再疼起来……"
+    },
+    {
+      "id": 1113,
+      "panicName": "丧子之物",
+      "lowMoraleDescription": "- 使用技能时，<mark=#ff000040><b><u>若吱咿为主要目标，则使自身的拼点威力+3，基础威力+2</u></b></mark>\n- 受到攻击时，对目标施加1层[TangleBlackYarn](每个技能最多3次)",
+      "panicDescription": "- <mark=#ff000040><b><u>所有攻击指定吱咿为目标</u></b></mark>\n- 战斗开始时，使所有技能的硬币转化为<mark=#ff000040><b><u>不可摧毁的硬币</u></b></mark>\n- 使用技能时，<mark=#ff000040><b><u>若吱咿为主要目标，则使自身的拼点威力+6，基础威力+4</u></b></mark>\n- 受到攻击时，对目标施加1层[TangleBlackYarn](每个技能最多6次)",
+      "flavor": "愤怒、悲伤、哭喊着，但这种感情想必就是所谓的业报吧。诞生与死亡紧紧相邻，这是在未曾做好承受巨大损失的觉悟的前提下，仍一直怀抱着卵的业报。这之中既没有善，也没有恶。有的只是愚昧。"
+    },
+    {
+      "id": 1110,
+      "panicName": "颤抖的双手",
+      "lowMoraleDescription": "- 受到的伤害+7.5%\n- 自身每次受到攻击时，对自身施加1层[Vibration](每个技能最多1次，每回合最多5次)",
+      "panicDescription": "- 受到的伤害+15%\n- 自身每次受到攻击时，使自身增加1级[Vibration]强度并对自身施加1层[Vibration](每个技能最多1次，每回合最多5次)",
+      "flavor": "双手开始颤抖的话，剪刀也会随之不稳……不能再这样裁剪下去了……"
+    },
+    {
+      "id": 1115,
+      "panicName": "堵塞的机器",
+      "lowMoraleDescription": "技能对速度值低于自身的目标造成的伤害-5%",
+      "panicDescription": "技能对速度值低于自身的目标造成的伤害-10%",
+      "flavor": "能固定比自己更快的东西吗？"
+    },
+    {
+      "id": 1112,
+      "panicName": "无法控制",
+      "lowMoraleDescription": "- 技能最终威力+1\n- 回合开始时，对除自身以外的全体友方单位施加1层[Reduction]",
+      "panicDescription": "- 技能最终威力+1\n- 回合开始时，对除自身以外的全体友方单位施加1层[Reduction]与1层[AttackDmgDown]"
+    },
+    {
+      "id": 1111,
+      "panicName": "回到最初的壳中…",
+      "lowMoraleDescription": "攻击等级-2，防御等级+2",
+      "panicDescription": "攻击等级-3，防御等级+4"
+    }
+  ]
+}
